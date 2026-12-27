@@ -1,0 +1,52 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>加工モデラー v6</title>
+<style>
+/*@CSS@*/
+</style>
+<header>
+ <button id="partBtn" aria-label="部品と素材"><b id="partName"></b><span id="partDim"></span><i id="partCnt"></i></button>
+ <button class="ib" id="addBtn" aria-label="部品を追加" style="width:48px;font-size:13px;font-weight:700">＋部品</button>
+ <button class="ib" id="drawBtn" aria-label="図面を作る" style="width:48px;font-size:13px;font-weight:700">図面</button>
+ <button class="ib" id="undo" aria-label="元に戻す"><svg viewBox="0 0 24 24"><path d="M9 14 4 9l5-5"/><path d="M4 9h10a6 6 0 0 1 0 12h-3"/></svg></button>
+ <button class="ib" id="redo" aria-label="やり直す"><svg viewBox="0 0 24 24"><path d="m15 14 5-5-5-5"/><path d="M20 9H10a6 6 0 0 0 0 12h3"/></svg></button>
+ <button class="ib" id="jsonBtn" aria-label="保存・読込"><svg viewBox="0 0 24 24"><path d="M5 3h11l3 3v15H5z"/><path d="M8 3v5h7V3"/><path d="M8 21v-7h8v7"/></svg></button>
+</header>
+<div id="stage">
+ <canvas id="gl"></canvas><canvas id="ov"></canvas>
+ <div id="views">
+  <button data-v="iso" aria-label="斜めから見る">ISO</button>
+  <button data-v="top" aria-label="上から見る">上</button>
+  <button data-v="front" aria-label="正面から見る">前</button>
+  <button data-v="right" aria-label="右から見る">右</button>
+  <button data-v="face" id="vFace" hidden aria-label="選んだ面を正面に">正対</button>
+  <button data-v="fit" aria-label="全体を表示">全体</button>
+  <div class="vsep"></div>
+  <button id="dimBtn" aria-pressed="true" aria-label="全体寸法の表示">寸法</button>
+  <button id="noteBtn" aria-pressed="false" aria-label="穴や面取りの寸法を表示">加工</button>
+  <button id="thBtn" aria-pressed="false" aria-label="ねじ山（らせん）を表示">ねじ</button>
+  <button id="xrayBtn" aria-pressed="false" aria-label="透視表示（半透明）">透視</button>
+  <button id="gridBtn" aria-pressed="true" aria-label="作業台の床グリッド">床線</button>
+  <button id="measBtn" aria-pressed="false" aria-label="2点間の距離を計測">計測</button>
+ </div>
+ <div id="hint"></div>
+ <div id="panel" hidden></div>
+</div>
+<div id="veil" hidden></div>
+<div id="sheet" class="sheet" hidden></div>
+<div id="toast" hidden></div><div id="dtip" hidden></div>
+<div id="kp" hidden>
+ <button>7</button><button>8</button><button>9</button><button class="k2" data-k="bs" aria-label="1文字消す">⌫</button>
+ <button>4</button><button>5</button><button>6</button><button class="k2" data-k="next">次へ</button>
+ <button>1</button><button>2</button><button>3</button><button class="ok" data-k="ok" id="kpOk">加工</button>
+ <button>0</button><button>.</button><button class="k2" data-k="hide" aria-label="キーパッドを閉じる">閉じる</button>
+</div>
+<script>
+/*@CORE@*/
+</script>
+<script>
+(()=>{
+/*@APP@*/
+})();
+</script>
+
+</body></html>

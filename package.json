@@ -1,0 +1,10 @@
+{
+  "name": "kakou-modeler-v6",
+  "version": "6.0.0",
+  "private": true,
+  "description": "軽量・スマホ対応・依存ゼロの金属加工・組立3Dモデラー（A3第三角法図面自動生成）",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node scripts/test.mjs"
+  }
+}
